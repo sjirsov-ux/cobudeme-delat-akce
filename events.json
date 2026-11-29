@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:09:32.012445+01:00",
+  "updatedAt": "2026-11-29T06:14:03.087014+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -24,62 +24,6 @@
       "sourceUrl": "https://hranicar-usti.cz/program/teige-dj-pavel-bidlo/",
       "ticketUrl": "https://hranicar-usti.cz/program/teige-dj-pavel-bidlo/",
       "description": "Koncert kapely teige a navazující party s DJ Pavlem Bidlem. Oficiální program Hraničáře uvádí začátek ve 20:30."
-    },
-    {
-      "id": "003bccd003167f81",
-      "title": "KOMENTOVANÉ PROHLÍDKY DOMU KULTURY",
-      "category": "other",
-      "venue": "Dům kultury",
-      "city": "Teplice",
-      "dateStart": "2026-11-28T14:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/komentovane-prohlidky-domu-kultury-40-let-2/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/komentovane-prohlidky-domu-kultury-40-let-2/"
-    },
-    {
-      "id": "d8883d1229f29da8",
-      "title": "Teplické Vánoce 2026",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-11-29T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.teplice.cz/",
-      "ticketUrl": "https://www.teplice.cz/"
-    },
-    {
-      "id": "19e920068a9ee01c",
-      "title": "Teplické Vánoce",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-11-29T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.teplice.cz/",
-      "ticketUrl": "https://www.teplice.cz/",
-      "dateEnd": "2026-12-23T00:00:00+01:00"
-    },
-    {
-      "id": "02fa9dc2abd31a64",
-      "title": "Rozsvícení vánočního stromu na Hřišti TJ Mojžíř T.J. Mojžíř",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-11-29T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/rozsviceni-vanocniho-stromu-na-hristi-tj-mojzir-2026-11-29",
-      "ticketUrl": "https://kamvusti.cz/akce/rozsviceni-vanocniho-stromu-na-hristi-tj-mojzir-2026-11-29"
-    },
-    {
-      "id": "b3d3311cb9b6a0bc",
-      "title": "Pokáč na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-11-29T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/pokac-na-usteckych-vanocich-2026-11-29",
-      "ticketUrl": "https://kamvusti.cz/akce/pokac-na-usteckych-vanocich-2026-11-29"
     },
     {
       "id": "bf5f936d1c007e81",
@@ -152,26 +96,15 @@
       "dateEnd": "2026-12-31T00:00:00+01:00"
     },
     {
-      "id": "c9b5d5c9a15a44a2",
-      "title": "KineDok: Je to ve hvězdách Knihovna Ústeckého kraje",
+      "id": "9af801c9f756007d",
+      "title": "něco něco na Ústeckých Vánocích Lidické Náměstí",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
       "dateStart": "2026-12-01T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/kinedok-je-to-ve-hvezdach-2026-12-01",
-      "ticketUrl": "https://kamvusti.cz/akce/kinedok-je-to-ve-hvezdach-2026-12-01"
-    },
-    {
-      "id": "910adc6b47a3fdd5",
-      "title": "Zimnice na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13",
-      "ticketUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13"
+      "sourceUrl": "https://kamvusti.cz/akce/neco-neco-na-usteckych-vanocich-2026-12-23",
+      "ticketUrl": "https://kamvusti.cz/akce/neco-neco-na-usteckych-vanocich-2026-12-23"
     },
     {
       "id": "71496a2a7de9f50c",
@@ -183,17 +116,6 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/"
-    },
-    {
-      "id": "ac84ae25bd68a35a",
-      "title": "Beata Bocek na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-02T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/beata-bocek-na-usteckych-vanocich-2026-12-02",
-      "ticketUrl": "https://kamvusti.cz/akce/beata-bocek-na-usteckych-vanocich-2026-12-02"
     },
     {
       "id": "cfcb79dff76c8dc0",
@@ -264,15 +186,37 @@
       "ticketUrl": "https://kamvusti.cz/akce/mikulasske-pohadky-svatovo-dividlo-2026-12-04"
     },
     {
-      "id": "cc1484e208b4b2d7",
-      "title": "Kristýna Císařová: Glitter & Grief Dům kultury",
+      "id": "cc5125c7fc7c852f",
+      "title": "Dům sv. Materny: Gipsy Laguna na Ústeckých Vánocích Lidické Náměstí",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
       "dateStart": "2026-12-04T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14",
-      "ticketUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14"
+      "sourceUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04",
+      "ticketUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04"
+    },
+    {
+      "id": "3b33100b8bfc71b0",
+      "title": "Aiko na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-04T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/aiko-na-usteckych-vanocich-2026-12-04",
+      "ticketUrl": "https://kamvusti.cz/akce/aiko-na-usteckych-vanocich-2026-12-04"
+    },
+    {
+      "id": "4491dcaf52bd57d7",
+      "title": "Michael Israel Volf na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-04T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/michael-israel-volf-na-usteckych-vanocich-2026-12-04",
+      "ticketUrl": "https://kamvusti.cz/akce/michael-israel-volf-na-usteckych-vanocich-2026-12-04"
     },
     {
       "id": "361c8dd83d11c823",
@@ -350,6 +294,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.usteckadraha.cz/",
       "ticketUrl": "https://www.usteckadraha.cz/"
+    },
+    {
+      "id": "27d3caca8e9bece2",
+      "title": "Čertovská nadílka v Sebuzíně Vila Sebuzín",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06",
+      "ticketUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06"
     },
     {
       "id": "a6397eacc7a13b3f",
