@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:22:55.007748+01:00",
+  "updatedAt": "2026-12-01T07:30:24.916099+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -26,76 +26,6 @@
       "description": "Koncert kapely teige a navazující party s DJ Pavlem Bidlem. Oficiální program Hraničáře uvádí začátek ve 20:30."
     },
     {
-      "id": "54f37fadb8e918cd",
-      "title": "MEZI NEBEM A ŽENOU",
-      "category": "other",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-11-30T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/mezi-nebem-a-zenou/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/mezi-nebem-a-zenou/"
-    },
-    {
-      "id": "66f53cfca1bf084a",
-      "title": "Advent plný barev",
-      "category": "other",
-      "venue": "Botanická zahrada",
-      "city": "Teplice",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.botanickateplice.cz/",
-      "ticketUrl": "https://www.botanickateplice.cz/",
-      "dateEnd": "2027-01-03T00:00:00+01:00"
-    },
-    {
-      "id": "ba8b977618d543ac",
-      "title": "Mýdlárna U Zámku",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.mydlarnauzamku.cz/",
-      "ticketUrl": "https://www.mydlarnauzamku.cz/",
-      "dateEnd": "2027-01-04T00:00:00+01:00"
-    },
-    {
-      "id": "5e74cc6329e89c95",
-      "title": "Čaj života",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.cajzivota.cz/",
-      "ticketUrl": "https://www.cajzivota.cz/",
-      "dateEnd": "2026-12-31T00:00:00+01:00"
-    },
-    {
-      "id": "05eea4bcf1c5212f",
-      "title": "Bohosudovské sklepení",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://bohosudovskesklepeni.cz/certoviny",
-      "ticketUrl": "https://bohosudovskesklepeni.cz/certoviny",
-      "dateEnd": "2026-12-31T00:00:00+01:00"
-    },
-    {
-      "id": "df63fd30f4b58999",
-      "title": "Divadlo Studna: Šupinka pro štěstí na Ústeckých Vánocích Lidické Náměstí",
-      "category": "theater",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/divadlo-studna-supinka-pro-stesti-na-usteckych-vanocich-2026-12-08",
-      "ticketUrl": "https://kamvusti.cz/akce/divadlo-studna-supinka-pro-stesti-na-usteckych-vanocich-2026-12-08"
-    },
-    {
       "id": "71496a2a7de9f50c",
       "title": "VÁNOČNÍ AKADEMIE",
       "category": "other",
@@ -105,6 +35,28 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/"
+    },
+    {
+      "id": "baedb0e0a1872550",
+      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-02T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-02",
+      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-02"
+    },
+    {
+      "id": "7faa628bc8a1ef8f",
+      "title": "Poutníci na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-02T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/poutnici-na-usteckych-vanocich-2026-12-02",
+      "ticketUrl": "https://kamvusti.cz/akce/poutnici-na-usteckych-vanocich-2026-12-02"
     },
     {
       "id": "ac84ae25bd68a35a",
@@ -161,17 +113,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/zs-brna-vanocni-zpivani-na-usteckych-vanocich-2026-12-03",
       "ticketUrl": "https://kamvusti.cz/akce/zs-brna-vanocni-zpivani-na-usteckych-vanocich-2026-12-03"
-    },
-    {
-      "id": "b3c6fa1f294bc635",
-      "title": "Sbor spolku „Za Sebuzín krásnější“ na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-03T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/sbor-spolku-za-sebuzin-krasnejsi-na-usteckych-vanocich-2026-12-03",
-      "ticketUrl": "https://kamvusti.cz/akce/sbor-spolku-za-sebuzin-krasnejsi-na-usteckych-vanocich-2026-12-03"
     },
     {
       "id": "6f34e8447c2a2f3e",
@@ -285,6 +226,17 @@
       "ticketUrl": "https://www.usteckadraha.cz/"
     },
     {
+      "id": "27d3caca8e9bece2",
+      "title": "Čertovská nadílka v Sebuzíně Vila Sebuzín",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06",
+      "ticketUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06"
+    },
+    {
       "id": "a6397eacc7a13b3f",
       "title": "PŮJDEM SPOLU DO BETLÉMA",
       "category": "other",
@@ -305,6 +257,18 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.ddmteplice.cz/akce/4037-mikulasska-na-dvore-ddm",
       "ticketUrl": "https://www.ddmteplice.cz/akce/4037-mikulasska-na-dvore-ddm"
+    },
+    {
+      "id": "19de238830d4f010",
+      "title": "Teplická knihovna",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-07T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.knihovna-teplice.cz/",
+      "ticketUrl": "https://www.knihovna-teplice.cz/",
+      "dateEnd": "2026-12-30T00:00:00+01:00"
     },
     {
       "id": "276580a0278efd2f",
@@ -362,6 +326,17 @@
       "ticketUrl": "https://www.arkadie.cz/"
     },
     {
+      "id": "0cffdb88ba1f5042",
+      "title": "Krušnohorské Vánoce",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://zamek-teplice.cz/cz",
+      "ticketUrl": "https://zamek-teplice.cz/cz"
+    },
+    {
       "id": "465389ee7f7824ae",
       "title": "3. ABONENTNÍ KONCERT CYKLU A",
       "category": "concert",
@@ -404,6 +379,52 @@
       "timeUnknown": true,
       "sourceUrl": "https://miladatour.cz/milada-run/",
       "ticketUrl": "https://miladatour.cz/milada-run/"
+    },
+    {
+      "id": "9ef78bedeb3ec986",
+      "title": "Punk a advent 2026",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.facebook.com/jakub.tauber.1/posts/punk-and-oi-advent-1212-2026-teplice-bartholomeus-od-17h-za-650-k%C4%8D-v-p%C5%99edprodeji/29451367224479446/",
+      "ticketUrl": "https://www.facebook.com/jakub.tauber.1/posts/punk-and-oi-advent-1212-2026-teplice-bartholomeus-od-17h-za-650-k%C4%8D-v-p%C5%99edprodeji/29451367224479446/",
+      "dateEnd": "2026-12-13T00:00:00+01:00"
+    },
+    {
+      "id": "6af38dd28b18008e",
+      "title": "Vánoční koncerty 2026",
+      "category": "concert",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://krusnohorsky-pevecky-sbor.cz/",
+      "ticketUrl": "https://krusnohorsky-pevecky-sbor.cz/",
+      "dateEnd": "2027-01-06T00:00:00+01:00"
+    },
+    {
+      "id": "e3c95b3f0bcdf430",
+      "title": "Vánoční dílna v muzeu",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://zamek-teplice.cz/cz",
+      "ticketUrl": "https://zamek-teplice.cz/cz"
+    },
+    {
+      "id": "9f12aa638dc80fe7",
+      "title": "Potápění s přístrojem",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.aquacentrum-teplice.cz/",
+      "ticketUrl": "https://www.aquacentrum-teplice.cz/"
     },
     {
       "id": "756f8db0e3fe852a",
@@ -470,6 +491,18 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/pohadkove-vanoce-s-konzervatori/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/pohadkove-vanoce-s-konzervatori/"
+    },
+    {
+      "id": "de315792436520cb",
+      "title": "Madona na vandru",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-16T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://zamek-teplice.cz/cz",
+      "ticketUrl": "https://zamek-teplice.cz/cz",
+      "dateEnd": "2027-05-16T00:00:00+02:00"
     },
     {
       "id": "dc40454b00ff46e8",
@@ -606,17 +639,6 @@
       "sourceUrl": "https://www.halateplice.cz/",
       "ticketUrl": "https://www.halateplice.cz/",
       "dateEnd": "2027-01-24T00:00:00+01:00"
-    },
-    {
-      "id": "6b28ed128fc3ef84",
-      "title": "Výstava Výstava: Architektura Ústí nad Labem 1845 - 1900 . – . Zámek Krásné Březno",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2027-10-05T00:00:00+02:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vystava-architektura-usti-nad-labem-1845-1900-2026-10-05",
-      "ticketUrl": "https://kamvusti.cz/akce/vystava-architektura-usti-nad-labem-1845-1900-2026-10-05"
     },
     {
       "id": "ae4187654dadc3f1",
