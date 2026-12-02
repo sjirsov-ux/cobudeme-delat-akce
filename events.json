@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:30:24.916099+01:00",
+  "updatedAt": "2026-12-02T07:13:35.512449+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -24,50 +24,6 @@
       "sourceUrl": "https://hranicar-usti.cz/program/teige-dj-pavel-bidlo/",
       "ticketUrl": "https://hranicar-usti.cz/program/teige-dj-pavel-bidlo/",
       "description": "Koncert kapely teige a navazující party s DJ Pavlem Bidlem. Oficiální program Hraničáře uvádí začátek ve 20:30."
-    },
-    {
-      "id": "71496a2a7de9f50c",
-      "title": "VÁNOČNÍ AKADEMIE",
-      "category": "other",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-01T16:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-akademie/"
-    },
-    {
-      "id": "baedb0e0a1872550",
-      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-02T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-02",
-      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-02"
-    },
-    {
-      "id": "7faa628bc8a1ef8f",
-      "title": "Poutníci na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-02T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/poutnici-na-usteckych-vanocich-2026-12-02",
-      "ticketUrl": "https://kamvusti.cz/akce/poutnici-na-usteckych-vanocich-2026-12-02"
-    },
-    {
-      "id": "ac84ae25bd68a35a",
-      "title": "Beata Bocek na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-02T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/beata-bocek-na-usteckych-vanocich-2026-12-02",
-      "ticketUrl": "https://kamvusti.cz/akce/beata-bocek-na-usteckych-vanocich-2026-12-02"
     },
     {
       "id": "cfcb79dff76c8dc0",
@@ -115,6 +71,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/zs-brna-vanocni-zpivani-na-usteckych-vanocich-2026-12-03"
     },
     {
+      "id": "9780eb1800b6f659",
+      "title": "Marienhof na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-03T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/marienhof-na-usteckych-vanocich-2026-12-03",
+      "ticketUrl": "https://kamvusti.cz/akce/marienhof-na-usteckych-vanocich-2026-12-03"
+    },
+    {
       "id": "6f34e8447c2a2f3e",
       "title": "JAK ANDĚLÍČEK ZACHRÁNIL VÁNOCE",
       "category": "other",
@@ -147,6 +114,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/mikulasske-pohadky-svatovo-dividlo-2026-12-04",
       "ticketUrl": "https://kamvusti.cz/akce/mikulasske-pohadky-svatovo-dividlo-2026-12-04"
+    },
+    {
+      "id": "cc1484e208b4b2d7",
+      "title": "Kristýna Císařová: Glitter & Grief Dům kultury",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-04T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14",
+      "ticketUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14"
+    },
+    {
+      "id": "cc5125c7fc7c852f",
+      "title": "Dům sv. Materny: Gipsy Laguna na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-04T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04",
+      "ticketUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04"
     },
     {
       "id": "361c8dd83d11c823",
@@ -191,17 +180,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/mikulas-v-zoo-2026-12-05",
       "ticketUrl": "https://kamvusti.cz/akce/mikulas-v-zoo-2026-12-05"
-    },
-    {
-      "id": "133b41cb21c465a1",
-      "title": "WILDWOOD: Tajemství zakázaného lesa Veřejný sál Hraničář",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-05T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/wildwood-tajemstvi-zakazaneho-lesa-2026-11-07",
-      "ticketUrl": "https://kamvusti.cz/akce/wildwood-tajemstvi-zakazaneho-lesa-2026-11-07"
     },
     {
       "id": "17a131fdba916374",
@@ -302,6 +280,17 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/rande-na-slepo/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/rande-na-slepo/"
+    },
+    {
+      "id": "610879555ab19b29",
+      "title": "Veřejné projednání Zoologická zahrada Ústí nad Labem",
+      "category": "garden",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-09T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/verejne-projednani-2026-12-09",
+      "ticketUrl": "https://kamvusti.cz/akce/verejne-projednani-2026-12-09"
     },
     {
       "id": "65c6ce65f03fa68f",
@@ -505,6 +494,18 @@
       "dateEnd": "2027-05-16T00:00:00+02:00"
     },
     {
+      "id": "ebb74505cb742abd",
+      "title": "Kino Květen",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-16T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.dkteplice.cz/",
+      "ticketUrl": "https://www.dkteplice.cz/",
+      "dateEnd": "2026-12-31T00:00:00+01:00"
+    },
+    {
       "id": "dc40454b00ff46e8",
       "title": "OD ADVENTU DO TŘÍ KRÁLŮ",
       "category": "other",
@@ -661,6 +662,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vystava-kristyna-cirarova-glitter-grief-2026-10-14",
       "ticketUrl": "https://kamvusti.cz/akce/vystava-kristyna-cirarova-glitter-grief-2026-10-14"
+    },
+    {
+      "id": "ff2e7e165f61cef1",
+      "title": "Výstava Výstava: Somnia In Stratis . – . Café Max",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-11-01T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01",
+      "ticketUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01"
     }
   ],
   "sources": [
