@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:13:35.512449+01:00",
+  "updatedAt": "2026-12-03T07:30:30.799810+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -26,28 +26,6 @@
       "description": "Koncert kapely teige a navazující party s DJ Pavlem Bidlem. Oficiální program Hraničáře uvádí začátek ve 20:30."
     },
     {
-      "id": "cfcb79dff76c8dc0",
-      "title": "AKADEMIE ZŠ MARŠOVSKÁ",
-      "category": "other",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-02T17:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/kouzlo-zimniho-trpytu-akademie-zs-marsovska/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/kouzlo-zimniho-trpytu-akademie-zs-marsovska/"
-    },
-    {
-      "id": "f8283feb911d0b30",
-      "title": "3. ABONENTNÍ KONCERT CYKLU K",
-      "category": "concert",
-      "venue": "Zahradní dům",
-      "city": "Teplice",
-      "dateStart": "2026-12-02T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-k-6/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-k-6/"
-    },
-    {
       "id": "christmas-party-studentska-unie-ujep-usti-2026-12-02",
       "title": "Christmas Party – Studentská unie UJEP",
       "category": "party",
@@ -58,28 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "30a1ebb2012174f5",
-      "title": "ZŠ Brná: Vánoční zpívání na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-03T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zs-brna-vanocni-zpivani-na-usteckych-vanocich-2026-12-03",
-      "ticketUrl": "https://kamvusti.cz/akce/zs-brna-vanocni-zpivani-na-usteckych-vanocich-2026-12-03"
-    },
-    {
-      "id": "9780eb1800b6f659",
-      "title": "Marienhof na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-03T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/marienhof-na-usteckych-vanocich-2026-12-03",
-      "ticketUrl": "https://kamvusti.cz/akce/marienhof-na-usteckych-vanocich-2026-12-03"
     },
     {
       "id": "6f34e8447c2a2f3e",
@@ -191,6 +147,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/divadlo-studna-mikulas-andel-cert-na-chudach-andelska-posta-2026-12-05",
       "ticketUrl": "https://kamvusti.cz/akce/divadlo-studna-mikulas-andel-cert-na-chudach-andelska-posta-2026-12-05"
+    },
+    {
+      "id": "cf112d0e0df42a9f",
+      "title": "Design Depo Knihovna Ústeckého kraje",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-05T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/design-depo-2026-12-05",
+      "ticketUrl": "https://kamvusti.cz/akce/design-depo-2026-12-05"
+    },
+    {
+      "id": "4bffa1193b391dce",
+      "title": "Musical School DDM na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-05T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/musical-school-ddm-na-usteckych-vanocich-2026-12-05",
+      "ticketUrl": "https://kamvusti.cz/akce/musical-school-ddm-na-usteckych-vanocich-2026-12-05"
     },
     {
       "id": "8e6523e2009469bc",
