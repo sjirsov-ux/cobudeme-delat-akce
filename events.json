@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:30:30.799810+01:00",
+  "updatedAt": "2026-12-04T06:22:57.604076+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -38,62 +38,6 @@
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
     },
     {
-      "id": "6f34e8447c2a2f3e",
-      "title": "JAK ANDĚLÍČEK ZACHRÁNIL VÁNOCE",
-      "category": "other",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-03T10:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/jak-andelicek-zachranil-vanoce/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/jak-andelicek-zachranil-vanoce/"
-    },
-    {
-      "id": "fd2e2f8c8176551b",
-      "title": "Vánoční mini trhy v infocentru",
-      "category": "garden",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-04T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://visitteplice.com/aktuality/vanoce-2026-mini-trhy/",
-      "ticketUrl": "https://visitteplice.com/aktuality/vanoce-2026-mini-trhy/",
-      "dateEnd": "2026-12-06T00:00:00+01:00"
-    },
-    {
-      "id": "8c94a3d477eca6f5",
-      "title": "Mikulášské pohádky - Sváťovo Dividlo Zámek Trmice",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-04T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/mikulasske-pohadky-svatovo-dividlo-2026-12-04",
-      "ticketUrl": "https://kamvusti.cz/akce/mikulasske-pohadky-svatovo-dividlo-2026-12-04"
-    },
-    {
-      "id": "cc1484e208b4b2d7",
-      "title": "Kristýna Císařová: Glitter & Grief Dům kultury",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-04T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14",
-      "ticketUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14"
-    },
-    {
-      "id": "cc5125c7fc7c852f",
-      "title": "Dům sv. Materny: Gipsy Laguna na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-04T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04",
-      "ticketUrl": "https://kamvusti.cz/akce/dum-sv-materny-gipsy-laguna-na-usteckych-vanocich-2026-12-04"
-    },
-    {
       "id": "361c8dd83d11c823",
       "title": "BECKHAM",
       "category": "other",
@@ -127,17 +71,6 @@
       "ticketUrl": "https://www.mdteplice.cz/component/content/article/mikulasska-jizda-5-12-2026?catid=8&Itemid=101"
     },
     {
-      "id": "ca4e303a785b05a8",
-      "title": "Mikuláš v zoo Zoologická zahrada Ústí nad Labem",
-      "category": "garden",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-05T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/mikulas-v-zoo-2026-12-05",
-      "ticketUrl": "https://kamvusti.cz/akce/mikulas-v-zoo-2026-12-05"
-    },
-    {
       "id": "17a131fdba916374",
       "title": "Divadlo Studna: Mikuláš, anděl, čert na chůdách & Andělská pošta na Ústeckých Vánocích Lidické Náměstí",
       "category": "theater",
@@ -149,17 +82,6 @@
       "ticketUrl": "https://kamvusti.cz/akce/divadlo-studna-mikulas-andel-cert-na-chudach-andelska-posta-2026-12-05"
     },
     {
-      "id": "cf112d0e0df42a9f",
-      "title": "Design Depo Knihovna Ústeckého kraje",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-05T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/design-depo-2026-12-05",
-      "ticketUrl": "https://kamvusti.cz/akce/design-depo-2026-12-05"
-    },
-    {
       "id": "4bffa1193b391dce",
       "title": "Musical School DDM na Ústeckých Vánocích Lidické Náměstí",
       "category": "other",
@@ -169,6 +91,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/musical-school-ddm-na-usteckych-vanocich-2026-12-05",
       "ticketUrl": "https://kamvusti.cz/akce/musical-school-ddm-na-usteckych-vanocich-2026-12-05"
+    },
+    {
+      "id": "47eb12b60abc91c1",
+      "title": "Léto s Monikou na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-05T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/leto-s-monikou-na-usteckych-vanocich-2026-12-05",
+      "ticketUrl": "https://kamvusti.cz/akce/leto-s-monikou-na-usteckych-vanocich-2026-12-05"
     },
     {
       "id": "8e6523e2009469bc",
@@ -191,6 +124,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06",
       "ticketUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06"
+    },
+    {
+      "id": "167f63e088190b09",
+      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-06",
+      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-06"
+    },
+    {
+      "id": "616d9a74d4e61d2e",
+      "title": "Monika Bublíková s kapelou na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/monika-bublikova-s-kapelou-na-usteckych-vanocich-2026-12-06",
+      "ticketUrl": "https://kamvusti.cz/akce/monika-bublikova-s-kapelou-na-usteckych-vanocich-2026-12-06"
     },
     {
       "id": "a6397eacc7a13b3f",
@@ -392,6 +347,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.aquacentrum-teplice.cz/",
       "ticketUrl": "https://www.aquacentrum-teplice.cz/"
+    },
+    {
+      "id": "3872654934f738c5",
+      "title": "Zkoušky na zkoušku Knihovna Ústeckého kraje",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zkousky-na-zkousku-2026-11-10",
+      "ticketUrl": "https://kamvusti.cz/akce/zkousky-na-zkousku-2026-11-10"
+    },
+    {
+      "id": "0a67740bdbb7fd41",
+      "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12"
     },
     {
       "id": "756f8db0e3fe852a",
