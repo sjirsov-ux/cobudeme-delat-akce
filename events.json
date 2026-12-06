@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:13:18.619011+01:00",
+  "updatedAt": "2026-12-06T14:26:56.178941+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,72 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "8e6523e2009469bc",
-      "title": "Mikulášským vlakem na Moldavu",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-06T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.usteckadraha.cz/",
-      "ticketUrl": "https://www.usteckadraha.cz/"
-    },
-    {
-      "id": "27d3caca8e9bece2",
-      "title": "Čertovská nadílka v Sebuzíně Vila Sebuzín",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-06T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06",
-      "ticketUrl": "https://kamvusti.cz/akce/certovska-nadilka-v-sebuzine-2026-12-06"
-    },
-    {
-      "id": "167f63e088190b09",
-      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-06T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-06",
-      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-06"
-    },
-    {
-      "id": "616d9a74d4e61d2e",
-      "title": "Monika Bublíková s kapelou na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-06T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/monika-bublikova-s-kapelou-na-usteckych-vanocich-2026-12-06",
-      "ticketUrl": "https://kamvusti.cz/akce/monika-bublikova-s-kapelou-na-usteckych-vanocich-2026-12-06"
-    },
-    {
-      "id": "3fdba055672acfeb",
-      "title": "Klára Vytisková & kapela na Ústeckých Vánocích Lidické Náměstí",
-      "category": "concert",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-06T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/klara-vytiskova-kapela-na-usteckych-vanocich-2026-12-06",
-      "ticketUrl": "https://kamvusti.cz/akce/klara-vytiskova-kapela-na-usteckych-vanocich-2026-12-06"
-    },
-    {
-      "id": "a6397eacc7a13b3f",
-      "title": "PŮJDEM SPOLU DO BETLÉMA",
-      "category": "other",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-06T11:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/pujdem-spolu-do-betlema-5/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/pujdem-spolu-do-betlema-5/"
     },
     {
       "id": "6bb59adfc6b9b03b",
@@ -182,15 +116,15 @@
       "ticketUrl": "https://kamvusti.cz/akce/ds-mozaika-vanocni-stripky-na-usteckych-vanocich-2026-12-08"
     },
     {
-      "id": "412c5f1db67fd3a6",
-      "title": "TALI na Ústeckých Vánocích Lidické Náměstí",
+      "id": "8759b7e5ebe89965",
+      "title": "Rakouský císař Ferdinand I. na Ústecku Oblastní muzeum v Ústí nad Labem",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
       "dateStart": "2026-12-08T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/tali-na-usteckych-vanocich-2026-12-12",
-      "ticketUrl": "https://kamvusti.cz/akce/tali-na-usteckych-vanocich-2026-12-12"
+      "sourceUrl": "https://kamvusti.cz/akce/rakousky-cisar-ferdinand-i-na-ustecku-2026-12-08",
+      "ticketUrl": "https://kamvusti.cz/akce/rakousky-cisar-ferdinand-i-na-ustecku-2026-12-08"
     },
     {
       "id": "09c7cd72c4a77335",
@@ -226,6 +160,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/verejne-projednani-2026-12-09"
     },
     {
+      "id": "fc9d2e8f2589226a",
+      "title": "zakázanÝovoce na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-09T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09",
+      "ticketUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09"
+    },
+    {
       "id": "65c6ce65f03fa68f",
       "title": "BÁRA POLÁKOVÁ – NĚHY26",
       "category": "other",
@@ -257,6 +202,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://zamek-teplice.cz/cz",
       "ticketUrl": "https://zamek-teplice.cz/cz"
+    },
+    {
+      "id": "cda3b04cdd1b25cc",
+      "title": "ZŠ Něštěmická: Těšíme se na Vánoce na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10"
     },
     {
       "id": "465389ee7f7824ae",
