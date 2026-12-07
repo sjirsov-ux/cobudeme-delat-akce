@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:26:56.178941+01:00",
+  "updatedAt": "2026-12-07T16:15:16.223535+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -38,40 +38,6 @@
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
     },
     {
-      "id": "6bb59adfc6b9b03b",
-      "title": "Mikulášská na dvoře DDM",
-      "category": "other",
-      "venue": "Místo konání DDM",
-      "city": "Teplice",
-      "dateStart": "2026-12-06T16:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.ddmteplice.cz/akce/4037-mikulasska-na-dvore-ddm",
-      "ticketUrl": "https://www.ddmteplice.cz/akce/4037-mikulasska-na-dvore-ddm"
-    },
-    {
-      "id": "19de238830d4f010",
-      "title": "Teplická knihovna",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-07T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.knihovna-teplice.cz/",
-      "ticketUrl": "https://www.knihovna-teplice.cz/",
-      "dateEnd": "2026-12-30T00:00:00+01:00"
-    },
-    {
-      "id": "e6886a211710e669",
-      "title": "Petr Soukup: Pidižvýk Knihovna Ústeckého kraje",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-07T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/petr-soukup-pidizvyk-2026-12-07",
-      "ticketUrl": "https://kamvusti.cz/akce/petr-soukup-pidizvyk-2026-12-07"
-    },
-    {
       "id": "276580a0278efd2f",
       "title": "BOLEST ZAD JE BATOH STRESU",
       "category": "other",
@@ -94,15 +60,15 @@
       "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-koncert-fesaku-s-hosty-2/"
     },
     {
-      "id": "e3a3ab241be722ac",
-      "title": "MŠ Motýlek & Děti z motýlku přejí krásné Vánoce na Ústeckých Vánocích Lidické Náměstí",
+      "id": "8090eb5614093bfb",
+      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
       "dateStart": "2026-12-08T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ms-motylek-deti-z-motylku-preji-krasne-vanoce-na-usteckych-v-2026-12-08",
-      "ticketUrl": "https://kamvusti.cz/akce/ms-motylek-deti-z-motylku-preji-krasne-vanoce-na-usteckych-v-2026-12-08"
+      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-10"
     },
     {
       "id": "d26ec459a0d006da",
@@ -169,6 +135,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09",
       "ticketUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09"
+    },
+    {
+      "id": "9a5b77d80ac424c1",
+      "title": "Čtvrt na smrt na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-09T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ctvrt-na-smrt-na-usteckych-vanocich-2026-12-09",
+      "ticketUrl": "https://kamvusti.cz/akce/ctvrt-na-smrt-na-usteckych-vanocich-2026-12-09"
     },
     {
       "id": "65c6ce65f03fa68f",
@@ -303,6 +280,39 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.aquacentrum-teplice.cz/",
       "ticketUrl": "https://www.aquacentrum-teplice.cz/"
+    },
+    {
+      "id": "d6180307616c62fb",
+      "title": "Americké Vánoce na kolech",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.olympiateplice.cz/",
+      "ticketUrl": "https://www.olympiateplice.cz/"
+    },
+    {
+      "id": "4c3fda9dfe16144c",
+      "title": "Vánoce v Zubrnicích Muzeum v přírodě Zubrnice",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460",
+      "ticketUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460"
+    },
+    {
+      "id": "0a67740bdbb7fd41",
+      "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12"
     },
     {
       "id": "756f8db0e3fe852a",
