@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:15:16.223535+01:00",
+  "updatedAt": "2026-12-08T16:28:40.123066+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,61 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "276580a0278efd2f",
-      "title": "BOLEST ZAD JE BATOH STRESU",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-07T17:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/bolest-zad-je-batoh-stresu/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/bolest-zad-je-batoh-stresu/"
-    },
-    {
-      "id": "e62c0d5090bfde91",
-      "title": "VÁNOČNÍ KONCERT FEŠÁKŮ S HOSTY",
-      "category": "concert",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-07T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/vanocni-koncert-fesaku-s-hosty-2/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-koncert-fesaku-s-hosty-2/"
-    },
-    {
-      "id": "8090eb5614093bfb",
-      "title": "Ústečtí trubači na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-08T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/ustecti-trubaci-na-usteckych-vanocich-2026-12-10"
-    },
-    {
-      "id": "d26ec459a0d006da",
-      "title": "DS Mozaika: Vánoční střípky na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-08T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ds-mozaika-vanocni-stripky-na-usteckych-vanocich-2026-12-08",
-      "ticketUrl": "https://kamvusti.cz/akce/ds-mozaika-vanocni-stripky-na-usteckych-vanocich-2026-12-08"
-    },
-    {
-      "id": "8759b7e5ebe89965",
-      "title": "Rakouský císař Ferdinand I. na Ústecku Oblastní muzeum v Ústí nad Labem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-08T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/rakousky-cisar-ferdinand-i-na-ustecku-2026-12-08",
-      "ticketUrl": "https://kamvusti.cz/akce/rakousky-cisar-ferdinand-i-na-ustecku-2026-12-08"
     },
     {
       "id": "09c7cd72c4a77335",
@@ -190,6 +135,39 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10",
       "ticketUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10"
+    },
+    {
+      "id": "96af3e374f6f9bb5",
+      "title": "Průdušky na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/prudusky-na-usteckych-vanocich-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/prudusky-na-usteckych-vanocich-2026-12-10"
+    },
+    {
+      "id": "5e587ac82f8b31e0",
+      "title": "Ženská práva jsou lidská práva Knihovna Ústeckého kraje",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zenska-prava-jsou-lidska-prava-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/zenska-prava-jsou-lidska-prava-2026-12-10"
+    },
+    {
+      "id": "69cf718c87882b37",
+      "title": "Zuřivý fotoreportér Miroslav Rada Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zurivy-fotoreporter-miroslav-rada-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/zurivy-fotoreporter-miroslav-rada-2026-12-10"
     },
     {
       "id": "465389ee7f7824ae",
@@ -293,17 +271,6 @@
       "ticketUrl": "https://www.olympiateplice.cz/"
     },
     {
-      "id": "4c3fda9dfe16144c",
-      "title": "Vánoce v Zubrnicích Muzeum v přírodě Zubrnice",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-12T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460",
-      "ticketUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460"
-    },
-    {
       "id": "0a67740bdbb7fd41",
       "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
       "category": "other",
@@ -313,6 +280,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12",
       "ticketUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12"
+    },
+    {
+      "id": "63c8939cab2acb73",
+      "title": "Mikulášská pro děti Město Trmice",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/mikulasska-pro-deti-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/mikulasska-pro-deti-2026-12-12"
     },
     {
       "id": "756f8db0e3fe852a",
