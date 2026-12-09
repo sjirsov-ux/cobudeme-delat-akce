@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:28:40.123066+01:00",
+  "updatedAt": "2026-12-09T18:54:13.755629+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,61 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "09c7cd72c4a77335",
-      "title": "RANDE NA SLEPO",
-      "category": "other",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-08T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/rande-na-slepo/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/rande-na-slepo/"
-    },
-    {
-      "id": "b5d7378734a56965",
-      "title": "MŠ Motýlek & Děti z motýlku přejí krásné Vánoce na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-09T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ms-motylek-deti-z-motylku-preji-krasne-vanoce-na-usteckych-v-2026-12-09",
-      "ticketUrl": "https://kamvusti.cz/akce/ms-motylek-deti-z-motylku-preji-krasne-vanoce-na-usteckych-v-2026-12-09"
-    },
-    {
-      "id": "610879555ab19b29",
-      "title": "Veřejné projednání Zoologická zahrada Ústí nad Labem",
-      "category": "garden",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-09T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/verejne-projednani-2026-12-09",
-      "ticketUrl": "https://kamvusti.cz/akce/verejne-projednani-2026-12-09"
-    },
-    {
-      "id": "fc9d2e8f2589226a",
-      "title": "zakázanÝovoce na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-09T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09",
-      "ticketUrl": "https://kamvusti.cz/akce/zakazanyovoce-na-usteckych-vanocich-2026-12-09"
-    },
-    {
-      "id": "9a5b77d80ac424c1",
-      "title": "Čtvrt na smrt na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-09T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ctvrt-na-smrt-na-usteckych-vanocich-2026-12-09",
-      "ticketUrl": "https://kamvusti.cz/akce/ctvrt-na-smrt-na-usteckych-vanocich-2026-12-09"
     },
     {
       "id": "65c6ce65f03fa68f",
@@ -148,17 +93,6 @@
       "ticketUrl": "https://kamvusti.cz/akce/prudusky-na-usteckych-vanocich-2026-12-10"
     },
     {
-      "id": "5e587ac82f8b31e0",
-      "title": "Ženská práva jsou lidská práva Knihovna Ústeckého kraje",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zenska-prava-jsou-lidska-prava-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/zenska-prava-jsou-lidska-prava-2026-12-10"
-    },
-    {
       "id": "69cf718c87882b37",
       "title": "Zuřivý fotoreportér Miroslav Rada Oblastní muzeum v Ústí nad Labem",
       "category": "other",
@@ -170,6 +104,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/zurivy-fotoreporter-miroslav-rada-2026-12-10"
     },
     {
+      "id": "d363700693e152dc",
+      "title": "Lucy & HangOver na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-10T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/lucy-hangover-na-usteckych-vanocich-2026-12-10",
+      "ticketUrl": "https://kamvusti.cz/akce/lucy-hangover-na-usteckych-vanocich-2026-12-10"
+    },
+    {
       "id": "465389ee7f7824ae",
       "title": "3. ABONENTNÍ KONCERT CYKLU A",
       "category": "concert",
@@ -179,6 +124,17 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-a-6/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-a-6/"
+    },
+    {
+      "id": "3443f11e0ab3b0a3",
+      "title": "Brass Bombers na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-11T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/brass-bombers-na-usteckych-vanocich-2026-12-11",
+      "ticketUrl": "https://kamvusti.cz/akce/brass-bombers-na-usteckych-vanocich-2026-12-11"
     },
     {
       "id": "6ec5aac8f2026f70",
@@ -271,6 +227,17 @@
       "ticketUrl": "https://www.olympiateplice.cz/"
     },
     {
+      "id": "4c3fda9dfe16144c",
+      "title": "Vánoce v Zubrnicích Muzeum v přírodě Zubrnice",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460",
+      "ticketUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460"
+    },
+    {
       "id": "0a67740bdbb7fd41",
       "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
       "category": "other",
@@ -280,6 +247,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12",
       "ticketUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12"
+    },
+    {
+      "id": "c858be2afda719d5",
+      "title": "Ebenezer: Vánoční koleda Veřejný sál Hraničář",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ebenezer-vanocni-koleda-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/ebenezer-vanocni-koleda-2026-12-12"
     },
     {
       "id": "63c8939cab2acb73",
