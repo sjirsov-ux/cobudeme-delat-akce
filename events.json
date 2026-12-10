@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:54:13.755629+01:00",
+  "updatedAt": "2026-12-10T20:39:15.076380+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,94 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "65c6ce65f03fa68f",
-      "title": "BÁRA POLÁKOVÁ – NĚHY26",
-      "category": "other",
-      "venue": "Krušnohorské divadlo - Velký sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-09T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/bara-polakova-nehy26/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/bara-polakova-nehy26/"
-    },
-    {
-      "id": "1b03aec0ba98ba3b",
-      "title": "Vánoce s Arkádií",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.arkadie.cz/",
-      "ticketUrl": "https://www.arkadie.cz/"
-    },
-    {
-      "id": "0cffdb88ba1f5042",
-      "title": "Krušnohorské Vánoce",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://zamek-teplice.cz/cz",
-      "ticketUrl": "https://zamek-teplice.cz/cz"
-    },
-    {
-      "id": "cda3b04cdd1b25cc",
-      "title": "ZŠ Něštěmická: Těšíme se na Vánoce na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/zs-nestemicka-tesime-se-na-vanoce-na-usteckych-vanocich-2026-12-10"
-    },
-    {
-      "id": "96af3e374f6f9bb5",
-      "title": "Průdušky na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/prudusky-na-usteckych-vanocich-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/prudusky-na-usteckych-vanocich-2026-12-10"
-    },
-    {
-      "id": "69cf718c87882b37",
-      "title": "Zuřivý fotoreportér Miroslav Rada Oblastní muzeum v Ústí nad Labem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zurivy-fotoreporter-miroslav-rada-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/zurivy-fotoreporter-miroslav-rada-2026-12-10"
-    },
-    {
-      "id": "d363700693e152dc",
-      "title": "Lucy & HangOver na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-10T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/lucy-hangover-na-usteckych-vanocich-2026-12-10",
-      "ticketUrl": "https://kamvusti.cz/akce/lucy-hangover-na-usteckych-vanocich-2026-12-10"
-    },
-    {
-      "id": "465389ee7f7824ae",
-      "title": "3. ABONENTNÍ KONCERT CYKLU A",
-      "category": "concert",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-10T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-a-6/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/3-abonentni-koncert-cyklu-a-6/"
     },
     {
       "id": "3443f11e0ab3b0a3",
@@ -227,17 +139,6 @@
       "ticketUrl": "https://www.olympiateplice.cz/"
     },
     {
-      "id": "4c3fda9dfe16144c",
-      "title": "Vánoce v Zubrnicích Muzeum v přírodě Zubrnice",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-12T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460",
-      "ticketUrl": "https://kamvusti.cz/akce/vanoce-v-zubrnicich-2026-12-12-9d460"
-    },
-    {
       "id": "0a67740bdbb7fd41",
       "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
       "category": "other",
@@ -271,6 +172,50 @@
       "ticketUrl": "https://kamvusti.cz/akce/mikulasska-pro-deti-2026-12-12"
     },
     {
+      "id": "45d944508a3fddbf",
+      "title": "Kde se rodí naděje pro mořské želvy Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/kde-se-rodi-nadeje-pro-morske-zelvy-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/kde-se-rodi-nadeje-pro-morske-zelvy-2026-12-12"
+    },
+    {
+      "id": "cff1760415e3c4f8",
+      "title": "Vánoční koncert Oblastní muzeum v Ústí nad Labem",
+      "category": "concert",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanocni-koncert-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/vanocni-koncert-2026-12-12"
+    },
+    {
+      "id": "bb312274b88e2ad3",
+      "title": "Vánoční kino kvíz Veřejný sál Hraničář",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanocni-kino-kviz-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/vanocni-kino-kviz-2026-12-12"
+    },
+    {
+      "id": "1e22cbee75dc97e0",
+      "title": "TALI na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-12T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/tali-na-usteckych-vanocich-2026-12-12",
+      "ticketUrl": "https://kamvusti.cz/akce/tali-na-usteckych-vanocich-2026-12-12"
+    },
+    {
       "id": "756f8db0e3fe852a",
       "title": "Vánoce s AGC",
       "category": "other",
@@ -302,6 +247,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.matadelceramic.cz/",
       "ticketUrl": "https://www.matadelceramic.cz/"
+    },
+    {
+      "id": "9d2c1b1dbca535a6",
+      "title": "Tajemství svátečního ubrusu Veřejný sál Hraničář",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-13T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/tajemstvi-svatecniho-ubrusu-2026-12-13",
+      "ticketUrl": "https://kamvusti.cz/akce/tajemstvi-svatecniho-ubrusu-2026-12-13"
+    },
+    {
+      "id": "745928348adcf0c8",
+      "title": "Vánoční koncert ZUŠ Evy Randové Divadlo města Ústí nad Labem",
+      "category": "concert",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-14T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanocni-koncert-zus-evy-randove-2026-12-14",
+      "ticketUrl": "https://kamvusti.cz/akce/vanocni-koncert-zus-evy-randove-2026-12-14"
     },
     {
       "id": "4cfea8006898d2af",
