@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:39:15.076380+01:00",
+  "updatedAt": "2026-12-11T21:49:19.082457+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,39 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "3443f11e0ab3b0a3",
-      "title": "Brass Bombers na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-11T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/brass-bombers-na-usteckych-vanocich-2026-12-11",
-      "ticketUrl": "https://kamvusti.cz/akce/brass-bombers-na-usteckych-vanocich-2026-12-11"
-    },
-    {
-      "id": "6ec5aac8f2026f70",
-      "title": "Perníková chaloupka I.",
-      "category": "other",
-      "venue": "Místo konání DDM",
-      "city": "Teplice",
-      "dateStart": "2026-12-11T16:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.ddmteplice.cz/akce/4040-pernikova-chaloupka-i",
-      "ticketUrl": "https://www.ddmteplice.cz/akce/4040-pernikova-chaloupka-i"
-    },
-    {
-      "id": "affaca4aa6aab547",
-      "title": "Perníková chaloupka II.",
-      "category": "other",
-      "venue": "Místo konání DDM",
-      "city": "Teplice",
-      "dateStart": "2026-12-11T17:30:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.ddmteplice.cz/akce/4041-pernikova-chaloupka-ii",
-      "ticketUrl": "https://www.ddmteplice.cz/akce/4041-pernikova-chaloupka-ii"
     },
     {
       "id": "09c433061c39b26b",
@@ -139,17 +106,6 @@
       "ticketUrl": "https://www.olympiateplice.cz/"
     },
     {
-      "id": "0a67740bdbb7fd41",
-      "title": "Muzeum čte dětem Oblastní muzeum v Ústí nad Labem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-12T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12",
-      "ticketUrl": "https://kamvusti.cz/akce/muzeum-cte-detem-2026-12-12"
-    },
-    {
       "id": "c858be2afda719d5",
       "title": "Ebenezer: Vánoční koleda Veřejný sál Hraničář",
       "category": "other",
@@ -170,17 +126,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/mikulasska-pro-deti-2026-12-12",
       "ticketUrl": "https://kamvusti.cz/akce/mikulasska-pro-deti-2026-12-12"
-    },
-    {
-      "id": "45d944508a3fddbf",
-      "title": "Kde se rodí naděje pro mořské želvy Oblastní muzeum v Ústí nad Labem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-12T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/kde-se-rodi-nadeje-pro-morske-zelvy-2026-12-12",
-      "ticketUrl": "https://kamvusti.cz/akce/kde-se-rodi-nadeje-pro-morske-zelvy-2026-12-12"
     },
     {
       "id": "cff1760415e3c4f8",
@@ -258,6 +203,28 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/tajemstvi-svatecniho-ubrusu-2026-12-13",
       "ticketUrl": "https://kamvusti.cz/akce/tajemstvi-svatecniho-ubrusu-2026-12-13"
+    },
+    {
+      "id": "df378b11a27d78bc",
+      "title": "Zimnice na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-13T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13",
+      "ticketUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13"
+    },
+    {
+      "id": "06dcc4609ed46b52",
+      "title": "Pavel Brümer Tribute Band na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-13T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/pavel-brumer-tribute-band-na-usteckych-vanocich-2026-12-13",
+      "ticketUrl": "https://kamvusti.cz/akce/pavel-brumer-tribute-band-na-usteckych-vanocich-2026-12-13"
     },
     {
       "id": "745928348adcf0c8",
@@ -405,6 +372,17 @@
       "sourceUrl": "https://www.ddmteplice.cz/akce/4042-vanocni-prespani-v-ddm",
       "ticketUrl": "https://www.ddmteplice.cz/akce/4042-vanocni-prespani-v-ddm",
       "dateEnd": "2026-12-19T00:00:00+01:00"
+    },
+    {
+      "id": "1c91d8c2883175a1",
+      "title": "MŠ V Zeleni: Vánoční vystoupení na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-19T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ms-v-zeleni-vanocni-vystoupeni-na-usteckych-vanocich-2026-12-19",
+      "ticketUrl": "https://kamvusti.cz/akce/ms-v-zeleni-vanocni-vystoupeni-na-usteckych-vanocich-2026-12-19"
     },
     {
       "id": "11d301d44fcc4e73",
