@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:37:19.838176+01:00",
+  "updatedAt": "2026-12-13T20:02:13.859339+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -38,61 +38,6 @@
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
     },
     {
-      "id": "756f8db0e3fe852a",
-      "title": "Vánoce s AGC",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-13T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.agc-processing.cz/",
-      "ticketUrl": "https://www.agc-processing.cz/"
-    },
-    {
-      "id": "e4a29133e3075846",
-      "title": "Vánoční Altán",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-13T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.mala-pariz.cz/",
-      "ticketUrl": "https://www.mala-pariz.cz/"
-    },
-    {
-      "id": "ca2e788bc21eb297",
-      "title": "Vánoční otevřený ateliér MatAdel",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-13T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.matadelceramic.cz/",
-      "ticketUrl": "https://www.matadelceramic.cz/"
-    },
-    {
-      "id": "df378b11a27d78bc",
-      "title": "Zimnice na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-13T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13",
-      "ticketUrl": "https://kamvusti.cz/akce/zimnice-na-usteckych-vanocich-2026-12-13"
-    },
-    {
-      "id": "06dcc4609ed46b52",
-      "title": "Pavel Brümer Tribute Band na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-13T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/pavel-brumer-tribute-band-na-usteckych-vanocich-2026-12-13",
-      "ticketUrl": "https://kamvusti.cz/akce/pavel-brumer-tribute-band-na-usteckych-vanocich-2026-12-13"
-    },
-    {
       "id": "745928348adcf0c8",
       "title": "Vánoční koncert ZUŠ Evy Randové Divadlo města Ústí nad Labem",
       "category": "concert",
@@ -102,17 +47,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vanocni-koncert-zus-evy-randove-2026-12-14",
       "ticketUrl": "https://kamvusti.cz/akce/vanocni-koncert-zus-evy-randove-2026-12-14"
-    },
-    {
-      "id": "e58e467ebb65a452",
-      "title": "Pouť do Říma: Via Francigena Informační Středisko Města Ústí nad Labem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-14T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/pout-do-rima-via-francigena-2026-12-14",
-      "ticketUrl": "https://kamvusti.cz/akce/pout-do-rima-via-francigena-2026-12-14"
     },
     {
       "id": "4cfea8006898d2af",
@@ -159,6 +93,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/vystavou-august-otto-s-jirim-preclikem-2026-12-15"
     },
     {
+      "id": "d7bb1bf15c3e3b23",
+      "title": "Číro na důchod na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-15T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/ciro-na-duchod-na-usteckych-vanocich-2026-12-15",
+      "ticketUrl": "https://kamvusti.cz/akce/ciro-na-duchod-na-usteckych-vanocich-2026-12-15"
+    },
+    {
       "id": "9d9bfb8d5d5eda71",
       "title": "POHÁDKOVÉ VÁNOCE S KONZERVATOŘÍ",
       "category": "other",
@@ -192,6 +137,28 @@
       "sourceUrl": "https://www.dkteplice.cz/",
       "ticketUrl": "https://www.dkteplice.cz/",
       "dateEnd": "2026-12-31T00:00:00+01:00"
+    },
+    {
+      "id": "02d6b6620d46fa1c",
+      "title": "Vánoce s DDM na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-16T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanoce-s-ddm-na-usteckych-vanocich-2026-12-16",
+      "ticketUrl": "https://kamvusti.cz/akce/vanoce-s-ddm-na-usteckych-vanocich-2026-12-16"
+    },
+    {
+      "id": "bdb4c7b8c702cb96",
+      "title": "Vánoční myslivecké troubení Oblastní muzeum v Ústí nad Labem",
+      "category": "concert",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-16T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vanocni-myslivecke-troubeni-2026-12-16",
+      "ticketUrl": "https://kamvusti.cz/akce/vanocni-myslivecke-troubeni-2026-12-16"
     },
     {
       "id": "dc40454b00ff46e8",
@@ -306,6 +273,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/loutky-bez-hranic-vanocni-svatba-snehulaka-karla-2026-12-20"
     },
     {
+      "id": "75ada9d94e4e7091",
+      "title": "kolektiv TMEL: Jizerské zázraky na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-20T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22",
+      "ticketUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22"
+    },
+    {
       "id": "b40218fcea7fff74",
       "title": "Vánoční baletní koncert TS Scenic Divadlo města Ústí nad Labem",
       "category": "concert",
@@ -315,17 +293,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vanocni-baletni-koncert-ts-scenic-2026-12-20",
       "ticketUrl": "https://kamvusti.cz/akce/vanocni-baletni-koncert-ts-scenic-2026-12-20"
-    },
-    {
-      "id": "43f7b107859a1efe",
-      "title": "DDM Musical school: Světlo v oknech Dům kultury",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-20T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ddm-musical-school-svetlo-v-oknech-2026-12-20",
-      "ticketUrl": "https://kamvusti.cz/akce/ddm-musical-school-svetlo-v-oknech-2026-12-20"
     },
     {
       "id": "71564111bfebbb1d",
