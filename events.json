@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:49:04.511582+01:00",
+  "updatedAt": "2026-12-16T01:20:13.074571+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,74 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "d4ab86480d2abba8",
-      "title": "Vánoce s DDM na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-15T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vanoce-s-ddm-na-usteckych-vanocich-2026-12-16",
-      "ticketUrl": "https://kamvusti.cz/akce/vanoce-s-ddm-na-usteckych-vanocich-2026-12-16"
-    },
-    {
-      "id": "dfc2420921d6179a",
-      "title": "Čtenářský klub: Knihotání Knihovna Ústeckého kraje",
-      "category": "party",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-15T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ctenarsky-klub-knihotani-2026-10-20",
-      "ticketUrl": "https://kamvusti.cz/akce/ctenarsky-klub-knihotani-2026-10-20"
-    },
-    {
-      "id": "9d9bfb8d5d5eda71",
-      "title": "POHÁDKOVÉ VÁNOCE S KONZERVATOŘÍ",
-      "category": "other",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-15T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/pohadkove-vanoce-s-konzervatori/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/pohadkove-vanoce-s-konzervatori/"
-    },
-    {
-      "id": "de315792436520cb",
-      "title": "Madona na vandru",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-16T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://zamek-teplice.cz/cz",
-      "ticketUrl": "https://zamek-teplice.cz/cz",
-      "dateEnd": "2027-05-16T00:00:00+02:00"
-    },
-    {
-      "id": "ebb74505cb742abd",
-      "title": "Kino Květen",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-16T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.dkteplice.cz/",
-      "ticketUrl": "https://www.dkteplice.cz/",
-      "dateEnd": "2026-12-31T00:00:00+01:00"
-    },
-    {
-      "id": "bdb4c7b8c702cb96",
-      "title": "Vánoční myslivecké troubení Oblastní muzeum v Ústí nad Labem",
-      "category": "concert",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-16T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vanocni-myslivecke-troubeni-2026-12-16",
-      "ticketUrl": "https://kamvusti.cz/akce/vanocni-myslivecke-troubeni-2026-12-16"
     },
     {
       "id": "dc40454b00ff46e8",
@@ -148,6 +80,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/chabagang-na-usteckych-vanocich-2026-12-17",
       "ticketUrl": "https://kamvusti.cz/akce/chabagang-na-usteckych-vanocich-2026-12-17"
+    },
+    {
+      "id": "3c483766e3be5efb",
+      "title": "Vystoupení studentů ZUŠ Chabařovice na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-17T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vystoupeni-studentu-zus-chabarovice-na-usteckych-vanocich-2026-12-17",
+      "ticketUrl": "https://kamvusti.cz/akce/vystoupeni-studentu-zus-chabarovice-na-usteckych-vanocich-2026-12-17"
     },
     {
       "id": "3597a68bbbacf485",
@@ -229,6 +172,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/ms-v-zeleni-vanocni-vystoupeni-na-usteckych-vanocich-2026-12-19"
     },
     {
+      "id": "4215f57833e10817",
+      "title": "Mint Market Vánoce Dům kultury",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-19T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19",
+      "ticketUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19"
+    },
+    {
       "id": "11d301d44fcc4e73",
       "title": "J. J. RYBA – ČESKÁ MŠE VÁNOČNÍ",
       "category": "other",
@@ -273,15 +227,26 @@
       "ticketUrl": "https://www.dkteplice.cz/udalost/via-sudetica/"
     },
     {
-      "id": "5e89fa3e57831fcc",
-      "title": "kolektiv TMEL: Jizerské zázraky na Ústeckých Vánocích Lidické Náměstí",
+      "id": "c99311609d06b4a6",
+      "title": "Štědrá zoo Zoologická zahrada Ústí nad Labem",
+      "category": "garden",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-24T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/stedra-zoo-2026-12-24",
+      "ticketUrl": "https://kamvusti.cz/akce/stedra-zoo-2026-12-24"
+    },
+    {
+      "id": "a7a3a22ab28efff8",
+      "title": "Hospodský kvíz v Šichtovce Sál Šichtovka",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
-      "dateStart": "2026-12-22T00:00:00+01:00",
+      "dateStart": "2026-12-28T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22",
-      "ticketUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22"
+      "sourceUrl": "https://kamvusti.cz/akce/hospodsky-kviz-v-sichtovce-2026-12-28",
+      "ticketUrl": "https://kamvusti.cz/akce/hospodsky-kviz-v-sichtovce-2026-12-28"
     },
     {
       "id": "4864321f9f13b01d",
