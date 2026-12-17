@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:22:06.894052+01:00",
+  "updatedAt": "2026-12-17T11:56:43.019708+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -38,61 +38,6 @@
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
     },
     {
-      "id": "dc40454b00ff46e8",
-      "title": "OD ADVENTU DO TŘÍ KRÁLŮ",
-      "category": "other",
-      "venue": "Zahradní dům",
-      "city": "Teplice",
-      "dateStart": "2026-12-16T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/od-adventu-do-tri-kralu/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/od-adventu-do-tri-kralu/"
-    },
-    {
-      "id": "fbf91c4d0695b0aa",
-      "title": "Rockoví kytaristé na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-17T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/rockovi-kytariste-na-usteckych-vanocich-2026-12-17",
-      "ticketUrl": "https://kamvusti.cz/akce/rockovi-kytariste-na-usteckych-vanocich-2026-12-17"
-    },
-    {
-      "id": "27d61eea2aa15525",
-      "title": "Čtenářský klub: Čtu, tedy jsem Knihovna Ústeckého kraje",
-      "category": "party",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-17T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ctenarsky-klub-ctu-tedy-jsem-2026-11-26",
-      "ticketUrl": "https://kamvusti.cz/akce/ctenarsky-klub-ctu-tedy-jsem-2026-11-26"
-    },
-    {
-      "id": "22177d89f72cf2dd",
-      "title": "Chabagang na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-17T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/chabagang-na-usteckych-vanocich-2026-12-17",
-      "ticketUrl": "https://kamvusti.cz/akce/chabagang-na-usteckych-vanocich-2026-12-17"
-    },
-    {
-      "id": "3c483766e3be5efb",
-      "title": "Vystoupení studentů ZUŠ Chabařovice na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-17T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vystoupeni-studentu-zus-chabarovice-na-usteckych-vanocich-2026-12-17",
-      "ticketUrl": "https://kamvusti.cz/akce/vystoupeni-studentu-zus-chabarovice-na-usteckych-vanocich-2026-12-17"
-    },
-    {
       "id": "3597a68bbbacf485",
       "title": "1. ABONENTNÍ KONCERT CYKLU C",
       "category": "concert",
@@ -114,6 +59,17 @@
       "sourceUrl": "https://www.facebook.com/LionsClubTepliceLadies/?locale=cs_CZ",
       "ticketUrl": "https://www.facebook.com/LionsClubTepliceLadies/?locale=cs_CZ",
       "dateEnd": "2026-12-20T00:00:00+01:00"
+    },
+    {
+      "id": "59533a209bcd4e75",
+      "title": "The Schmelz na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-18T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/the-schmelz-na-usteckych-vanocich-2026-12-18",
+      "ticketUrl": "https://kamvusti.cz/akce/the-schmelz-na-usteckych-vanocich-2026-12-18"
     },
     {
       "id": "faa7cbaf190dc06d",
@@ -181,6 +137,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19",
       "ticketUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19"
+    },
+    {
+      "id": "a1a058c8890e2435",
+      "title": "Severská bitva - Francův memoriál Speciální ZŠ pod Parkem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-19T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/severska-bitva-francuv-memorial-2026-12-19",
+      "ticketUrl": "https://kamvusti.cz/akce/severska-bitva-francuv-memorial-2026-12-19"
     },
     {
       "id": "11d301d44fcc4e73",
