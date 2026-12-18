@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:56:43.019708+01:00",
+  "updatedAt": "2026-12-18T11:31:37.276788+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,40 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "3597a68bbbacf485",
-      "title": "1. ABONENTNÍ KONCERT CYKLU C",
-      "category": "concert",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2026-12-17T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-c-6/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-c-6/"
-    },
-    {
-      "id": "49b3a20012059773",
-      "title": "16. Vánoční trhy",
-      "category": "garden",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-18T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.facebook.com/LionsClubTepliceLadies/?locale=cs_CZ",
-      "ticketUrl": "https://www.facebook.com/LionsClubTepliceLadies/?locale=cs_CZ",
-      "dateEnd": "2026-12-20T00:00:00+01:00"
-    },
-    {
-      "id": "59533a209bcd4e75",
-      "title": "The Schmelz na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-18T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/the-schmelz-na-usteckych-vanocich-2026-12-18",
-      "ticketUrl": "https://kamvusti.cz/akce/the-schmelz-na-usteckych-vanocich-2026-12-18"
     },
     {
       "id": "faa7cbaf190dc06d",
@@ -117,39 +83,6 @@
       "dateEnd": "2026-12-19T00:00:00+01:00"
     },
     {
-      "id": "1c91d8c2883175a1",
-      "title": "MŠ V Zeleni: Vánoční vystoupení na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-19T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ms-v-zeleni-vanocni-vystoupeni-na-usteckych-vanocich-2026-12-19",
-      "ticketUrl": "https://kamvusti.cz/akce/ms-v-zeleni-vanocni-vystoupeni-na-usteckych-vanocich-2026-12-19"
-    },
-    {
-      "id": "4215f57833e10817",
-      "title": "Mint Market Vánoce Dům kultury",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-19T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19",
-      "ticketUrl": "https://kamvusti.cz/akce/mint-market-vanoce-2026-12-19"
-    },
-    {
-      "id": "a1a058c8890e2435",
-      "title": "Severská bitva - Francův memoriál Speciální ZŠ pod Parkem",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-19T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/severska-bitva-francuv-memorial-2026-12-19",
-      "ticketUrl": "https://kamvusti.cz/akce/severska-bitva-francuv-memorial-2026-12-19"
-    },
-    {
       "id": "11d301d44fcc4e73",
       "title": "J. J. RYBA – ČESKÁ MŠE VÁNOČNÍ",
       "category": "other",
@@ -183,6 +116,28 @@
       "ticketUrl": "https://kamvusti.cz/akce/ddm-musical-school-svetlo-v-oknech-2026-12-20"
     },
     {
+      "id": "4578a5676c0fbce6",
+      "title": "Matěj Koudelka na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-20T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/matej-koudelka-na-usteckych-vanocich-2026-12-20",
+      "ticketUrl": "https://kamvusti.cz/akce/matej-koudelka-na-usteckych-vanocich-2026-12-20"
+    },
+    {
+      "id": "ecb6f2f01eab0c04",
+      "title": "No Bad Notes na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-20T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/no-bad-notes-na-usteckych-vanocich-2026-12-20",
+      "ticketUrl": "https://kamvusti.cz/akce/no-bad-notes-na-usteckych-vanocich-2026-12-20"
+    },
+    {
       "id": "71564111bfebbb1d",
       "title": "VIA SUDETICA",
       "category": "other",
@@ -192,6 +147,28 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/via-sudetica/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/via-sudetica/"
+    },
+    {
+      "id": "743ee26335947bde",
+      "title": "Lepší večer",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-22T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.facebook.com/p/HVJEZDA-Teplice-100044278855173/?locale=cs_CZ",
+      "ticketUrl": "https://www.facebook.com/p/HVJEZDA-Teplice-100044278855173/?locale=cs_CZ"
+    },
+    {
+      "id": "5e89fa3e57831fcc",
+      "title": "kolektiv TMEL: Jizerské zázraky na Ústeckých Vánocích Lidické Náměstí",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2026-12-22T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22",
+      "ticketUrl": "https://kamvusti.cz/akce/kolektiv-tmel-jizerske-zazraky-na-usteckych-vanocich-2026-12-22"
     },
     {
       "id": "c99311609d06b4a6",
@@ -216,6 +193,17 @@
       "ticketUrl": "https://kamvusti.cz/akce/hospodsky-kviz-v-sichtovce-2026-12-28"
     },
     {
+      "id": "a392b9c1b09f0aac",
+      "title": "Silvestr v Lipovce",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2026-12-31T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.facebook.com/Lipova33/",
+      "ticketUrl": "https://www.facebook.com/Lipova33/"
+    },
+    {
       "id": "4864321f9f13b01d",
       "title": "NOVOROČNÍ KONCERT SČF",
       "category": "concert",
@@ -225,6 +213,39 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/"
+    },
+    {
+      "id": "7207f82d03291bea",
+      "title": "3. ABONENTNÍ KONCERT CYKLU B",
+      "category": "concert",
+      "venue": "Dům kultury - Koncertní sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-07T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.korbel@stredohori.czdkteplice.cz/udalost/3-abonentni-koncert-cyklu-b-6/",
+      "ticketUrl": "https://www.korbel@stredohori.czdkteplice.cz/udalost/3-abonentni-koncert-cyklu-b-6/"
+    },
+    {
+      "id": "9d39565c37f4a621",
+      "title": "Krušnohorský ples",
+      "category": "party",
+      "venue": "Krušnohorské divadlo",
+      "city": "Teplice",
+      "dateStart": "2027-01-08T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/krusnohorsky-ples-5/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/krusnohorsky-ples-5/"
+    },
+    {
+      "id": "993c717662a9a7b1",
+      "title": "MARIAN VOJTKO & MORAVSKÉ KLAVÍRNÍ TRIO",
+      "category": "other",
+      "venue": "Dům kultury - Koncertní sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-11T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/marian-vojtko-moravske-klavirni-trio/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/marian-vojtko-moravske-klavirni-trio/"
     },
     {
       "id": "788348b3d44732b4",
@@ -239,6 +260,95 @@
       "dateEnd": "2027-06-30T00:00:00+02:00"
     },
     {
+      "id": "0189b7af4137e68d",
+      "title": "4. ABONENTNÍ KONCERT CYKLU K",
+      "category": "concert",
+      "venue": "Zahradní dům",
+      "city": "Teplice",
+      "dateStart": "2027-01-13T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/4-abonentni-koncert-cyklu-k-6/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/4-abonentni-koncert-cyklu-k-6/"
+    },
+    {
+      "id": "4b5cfe8da7686c53",
+      "title": "Beckham (divadelní záznam)",
+      "category": "other",
+      "venue": "Kino Květen",
+      "city": "Teplice",
+      "dateStart": "2027-01-13T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/beckham-divadelni-zaznam/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/beckham-divadelni-zaznam/"
+    },
+    {
+      "id": "272fbd9930fcc325",
+      "title": "Povánoční výprodej",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-01-15T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://cesky.porcelan.cz/",
+      "ticketUrl": "https://cesky.porcelan.cz/",
+      "dateEnd": "2027-01-16T00:00:00+01:00"
+    },
+    {
+      "id": "8e8fc65037ba9725",
+      "title": "LÁZEŇSKÝ PLES",
+      "category": "party",
+      "venue": "Krušnohorské divadlo",
+      "city": "Teplice",
+      "dateStart": "2027-01-15T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/lazensky-ples-24/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/lazensky-ples-24/"
+    },
+    {
+      "id": "8ac0792fc8782de3",
+      "title": "PSTRUZI",
+      "category": "other",
+      "venue": "Krušnohorské divadlo - Velký sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-18T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/pstruzi/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/pstruzi/"
+    },
+    {
+      "id": "997d2a0479bec474",
+      "title": "KDO JSOU MANIPULÁTOŘI A JAK FUNGUJÍ",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-01-19T17:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/kdo-jsou-manipulatori-a-jak-funguji/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/kdo-jsou-manipulatori-a-jak-funguji/"
+    },
+    {
+      "id": "7d4ba42ff2773488",
+      "title": "Koncertní verze muzikálu DRACULA",
+      "category": "concert",
+      "venue": "Krušnohorské divadlo - Velký sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-20T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/koncertni-verze-muzikalu-dracula/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/koncertni-verze-muzikalu-dracula/"
+    },
+    {
+      "id": "3c22ba0b6b74b416",
+      "title": "4. ABONENTNÍ KONCERT CYKLU A",
+      "category": "concert",
+      "venue": "Dům kultury - Koncertní sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-21T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/4-abonentni-koncert-cyklu-a-6/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/4-abonentni-koncert-cyklu-a-6/"
+    },
+    {
       "id": "7feaaa6e518e49b4",
       "title": "Velká cena Teplice",
       "category": "other",
@@ -249,6 +359,95 @@
       "sourceUrl": "https://www.halateplice.cz/",
       "ticketUrl": "https://www.halateplice.cz/",
       "dateEnd": "2027-01-24T00:00:00+01:00"
+    },
+    {
+      "id": "3081595216294440",
+      "title": "JAKUB SMOLÍK – 40 LET S VÁMI",
+      "category": "other",
+      "venue": "Krušnohorské divadlo - Velký sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-24T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/jakub-smolik-40-let-s-vami/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/jakub-smolik-40-let-s-vami/"
+    },
+    {
+      "id": "ddea98baed675b3d",
+      "title": "ZRCADLOVÝ EFEKT",
+      "category": "other",
+      "venue": "Krušnohorské divadlo - Velký sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-25T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/zrcadlovy-efekt/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/zrcadlovy-efekt/"
+    },
+    {
+      "id": "b657379f21c41d49",
+      "title": "MARTIN LOEW-MADAGASKAR",
+      "category": "other",
+      "venue": "Kino Květen",
+      "city": "Teplice",
+      "dateStart": "2027-01-26T18:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/martin-loew-cestovatelska-diashow-madagaskar/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/martin-loew-cestovatelska-diashow-madagaskar/"
+    },
+    {
+      "id": "2d4e624eb421af40",
+      "title": "Nocování se zvířátky - pololetní prázdniny",
+      "category": "other",
+      "venue": "Místo konání DDM",
+      "city": "Teplice",
+      "dateStart": "2027-01-28T17:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.ddmteplice.cz/akce/4052-nocovani-se-zviratky-pololetni-prazdniny",
+      "ticketUrl": "https://www.ddmteplice.cz/akce/4052-nocovani-se-zviratky-pololetni-prazdniny",
+      "dateEnd": "2027-01-29T00:00:00+01:00"
+    },
+    {
+      "id": "56f79b006d25bc5a",
+      "title": "1. ABONENTNÍ KONCERT CYKLU M",
+      "category": "concert",
+      "venue": "Dům kultury - Koncertní sál",
+      "city": "Teplice",
+      "dateStart": "2027-01-28T19:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-m-3/",
+      "ticketUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-m-3/"
+    },
+    {
+      "id": "929dff3ed03d63c1",
+      "title": "3D tisk workshop - pololetní prázdniny",
+      "category": "other",
+      "venue": "Místo konání DDM",
+      "city": "Teplice",
+      "dateStart": "2027-01-29T08:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.ddmteplice.cz/akce/4053-3d-tisk-workshop-pololetni-prazdniny",
+      "ticketUrl": "https://www.ddmteplice.cz/akce/4053-3d-tisk-workshop-pololetni-prazdniny"
+    },
+    {
+      "id": "bd5e60a5ce49ad39",
+      "title": "Svět pod plátnem - pololetní prázdniny",
+      "category": "other",
+      "venue": "Místo konání DDM",
+      "city": "Teplice",
+      "dateStart": "2027-01-29T08:00:00+01:00",
+      "timeUnknown": false,
+      "sourceUrl": "https://www.ddmteplice.cz/akce/4051-svet-pod-platnem-pololetni-prazdniny",
+      "ticketUrl": "https://www.ddmteplice.cz/akce/4051-svet-pod-platnem-pololetni-prazdniny"
+    },
+    {
+      "id": "40a3ff6d6aa837e7",
+      "title": "Běh pro Kačku",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-02-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.behprokacku.cz/",
+      "ticketUrl": "https://www.behprokacku.cz/"
     },
     {
       "id": "c7dee097fceb0b9c",
@@ -271,17 +470,6 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14",
       "ticketUrl": "https://kamvusti.cz/akce/kristyna-cisarova-glitter-grief-2026-10-14"
-    },
-    {
-      "id": "ea45915574fa128d",
-      "title": "Výstava Výstava: Kristýna Císařová: Glitter & Grief . – . Dům kultury",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2027-10-14T00:00:00+02:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/vystava-kristyna-cirarova-glitter-grief-2026-10-14",
-      "ticketUrl": "https://kamvusti.cz/akce/vystava-kristyna-cirarova-glitter-grief-2026-10-14"
     },
     {
       "id": "ff2e7e165f61cef1",
