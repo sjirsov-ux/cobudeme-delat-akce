@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:00:28.068982+01:00",
+  "updatedAt": "2026-12-20T11:06:36.092257+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,50 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "11d301d44fcc4e73",
-      "title": "J. J. RYBA – ČESKÁ MŠE VÁNOČNÍ",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-19T19:00:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/"
-    },
-    {
-      "id": "43f7b107859a1efe",
-      "title": "DDM Musical school: Světlo v oknech Dům kultury",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-20T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ddm-musical-school-svetlo-v-oknech-2026-12-20",
-      "ticketUrl": "https://kamvusti.cz/akce/ddm-musical-school-svetlo-v-oknech-2026-12-20"
-    },
-    {
-      "id": "ecb6f2f01eab0c04",
-      "title": "No Bad Notes na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-20T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/no-bad-notes-na-usteckych-vanocich-2026-12-20",
-      "ticketUrl": "https://kamvusti.cz/akce/no-bad-notes-na-usteckych-vanocich-2026-12-20"
-    },
-    {
-      "id": "1c3fc3f1b581e367",
-      "title": "Jolly na Ústeckých Vánocích Lidické Náměstí",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-20T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/jolly-na-usteckych-vanocich-2026-12-23",
-      "ticketUrl": "https://kamvusti.cz/akce/jolly-na-usteckych-vanocich-2026-12-23"
     },
     {
       "id": "71564111bfebbb1d",
@@ -246,6 +202,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vanocni-koncert-2026-12-12",
       "ticketUrl": "https://kamvusti.cz/akce/vanocni-koncert-2026-12-12"
+    },
+    {
+      "id": "23dba67a982f119a",
+      "title": "Čekni: Ti otravní králíci Knihovna Ústeckého kraje",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-11T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/cekni-ti-otravni-kralici-2027-01-11",
+      "ticketUrl": "https://kamvusti.cz/akce/cekni-ti-otravni-kralici-2027-01-11"
     },
     {
       "id": "993c717662a9a7b1",
