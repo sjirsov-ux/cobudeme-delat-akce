@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:32:24.151034+01:00",
+  "updatedAt": "2026-12-23T12:27:10.109108+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,17 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "d838e20ce08ab487",
-      "title": "Loutkové divadlo mezi svátky - Dračák Čajovna U vysmáté žáby",
-      "category": "theater",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2026-12-29T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/loutkove-divadlo-mezi-svatky-dracak-2026-12-29",
-      "ticketUrl": "https://kamvusti.cz/akce/loutkove-divadlo-mezi-svatky-dracak-2026-12-29"
     },
     {
       "id": "f84063989b06ad8e",
@@ -102,6 +91,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/ustecky-masopust-2027-2027-01-16",
       "ticketUrl": "https://kamvusti.cz/akce/ustecky-masopust-2027-2027-01-16"
+    },
+    {
+      "id": "598aaa5a39b53fd0",
+      "title": "Popelka Divadlo města Ústí nad Labem",
+      "category": "theater",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-21T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/popelka-2027-01-21",
+      "ticketUrl": "https://kamvusti.cz/akce/popelka-2027-01-21"
     },
     {
       "id": "c7dee097fceb0b9c",
