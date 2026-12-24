@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:27:10.109108+01:00",
+  "updatedAt": "2026-12-24T12:27:11.357508+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -113,6 +113,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vystava-zjeveni-svateho-vaclava-2026-06-06",
       "ticketUrl": "https://kamvusti.cz/akce/vystava-zjeveni-svateho-vaclava-2026-06-06"
+    },
+    {
+      "id": "791366dc436ef5f2",
+      "title": "Výstava Výstava: Ruiny - Architektira opuštěných budoucností . – . Veřejný sál Hraničář",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-09-24T00:00:00+02:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vystava-ruiny-architektira-opustenych-budoucnosti-2026-09-24",
+      "ticketUrl": "https://kamvusti.cz/akce/vystava-ruiny-architektira-opustenych-budoucnosti-2026-09-24"
     },
     {
       "id": "ff2e7e165f61cef1",
