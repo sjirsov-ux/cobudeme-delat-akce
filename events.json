@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:08:30.787629+01:00",
+  "updatedAt": "2026-12-28T14:01:53.780372+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -80,6 +80,17 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/krusnohorsky-ples-5/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/krusnohorsky-ples-5/"
+    },
+    {
+      "id": "d7b155b0fbeff9db",
+      "title": "Wonkova továrna na sladkosti TADELAND",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-09T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/wonkova-tovarna-na-sladkosti-2027-01-09",
+      "ticketUrl": "https://kamvusti.cz/akce/wonkova-tovarna-na-sladkosti-2027-01-09"
     },
     {
       "id": "f84063989b06ad8e",
@@ -205,15 +216,15 @@
       "ticketUrl": "https://www.dkteplice.cz/udalost/lazensky-ples-24/"
     },
     {
-      "id": "4d455738f8d3d3a9",
-      "title": "Ústecký Masopust 2027 Kostelní Náměstí",
+      "id": "8dbe28c457d176c5",
+      "title": "Přespávačka TADELAND",
       "category": "other",
       "venue": "Ústí nad Labem",
       "city": "Ústí nad Labem",
       "dateStart": "2027-01-16T00:00:00+01:00",
       "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/ustecky-masopust-2027-2027-01-16",
-      "ticketUrl": "https://kamvusti.cz/akce/ustecky-masopust-2027-2027-01-16"
+      "sourceUrl": "https://kamvusti.cz/akce/prespavacka-2027-01-16",
+      "ticketUrl": "https://kamvusti.cz/akce/prespavacka-2027-01-16"
     },
     {
       "id": "8ac0792fc8782de3",
@@ -258,17 +269,6 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/koncertni-verze-muzikalu-dracula/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/koncertni-verze-muzikalu-dracula/"
-    },
-    {
-      "id": "598aaa5a39b53fd0",
-      "title": "Popelka Divadlo města Ústí nad Labem",
-      "category": "theater",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2027-01-21T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/popelka-2027-01-21",
-      "ticketUrl": "https://kamvusti.cz/akce/popelka-2027-01-21"
     },
     {
       "id": "3c22ba0b6b74b416",
