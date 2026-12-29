@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:01:53.780372+01:00",
+  "updatedAt": "2026-12-29T13:28:45.669786+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -47,6 +47,18 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.facebook.com/Lipova33/",
       "ticketUrl": "https://www.facebook.com/Lipova33/"
+    },
+    {
+      "id": "7a1df2d967e490a5",
+      "title": "Čaj života",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-01-01T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.cajzivota.cz/",
+      "ticketUrl": "https://www.cajzivota.cz/",
+      "dateEnd": "2027-01-31T00:00:00+01:00"
     },
     {
       "id": "4864321f9f13b01d",
@@ -515,6 +527,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01",
       "ticketUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01"
+    },
+    {
+      "id": "c12bde13338ed8f7",
+      "title": "Výstava Výstava: Kateřina Komm - Psát sebou . – . Galerie Emila Filly",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-11-28T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vystava-katerina-komm-psat-sebou-2026-11-28",
+      "ticketUrl": "https://kamvusti.cz/akce/vystava-katerina-komm-psat-sebou-2026-11-28"
     }
   ],
   "sources": [
