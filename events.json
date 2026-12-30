@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:28:45.669786+01:00",
+  "updatedAt": "2026-12-30T12:51:02.514906+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -58,6 +58,18 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.cajzivota.cz/",
       "ticketUrl": "https://www.cajzivota.cz/",
+      "dateEnd": "2027-01-31T00:00:00+01:00"
+    },
+    {
+      "id": "600b86d3b538d6c4",
+      "title": "Regionální muzeum Teplice",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-01-01T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.muzeum-teplice.cz/aktuality/lednovy-program",
+      "ticketUrl": "https://www.muzeum-teplice.cz/aktuality/lednovy-program",
       "dateEnd": "2027-01-31T00:00:00+01:00"
     },
     {
@@ -371,6 +383,18 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-m-3/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/1-abonentni-koncert-cyklu-m-3/"
+    },
+    {
+      "id": "249ab04320dcc3dd",
+      "title": "Společné dědictví Krušnohoří",
+      "category": "other",
+      "venue": "Teplice",
+      "city": "Teplice",
+      "dateStart": "2027-01-29T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://www.muzeum-teplice.cz/vystavy/spolecne-dedictvi-krusnohori",
+      "ticketUrl": "https://www.muzeum-teplice.cz/vystavy/spolecne-dedictvi-krusnohori",
+      "dateEnd": "2027-03-14T00:00:00+01:00"
     },
     {
       "id": "929dff3ed03d63c1",
