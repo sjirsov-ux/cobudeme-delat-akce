@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:51:02.514906+01:00",
+  "updatedAt": "2026-12-31T13:17:18.405827+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -38,17 +38,6 @@
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
     },
     {
-      "id": "a392b9c1b09f0aac",
-      "title": "Silvestr v Lipovce",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2026-12-31T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.facebook.com/Lipova33/",
-      "ticketUrl": "https://www.facebook.com/Lipova33/"
-    },
-    {
       "id": "7a1df2d967e490a5",
       "title": "Čaj života",
       "category": "other",
@@ -82,6 +71,28 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/",
       "ticketUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/"
+    },
+    {
+      "id": "4792169c4fb5b5f5",
+      "title": "Tříkrálový koncert Oblastní muzeum v Ústí nad Labem",
+      "category": "concert",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-06T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/trikralovy-koncert-2027-01-06",
+      "ticketUrl": "https://kamvusti.cz/akce/trikralovy-koncert-2027-01-06"
+    },
+    {
+      "id": "e2849001086fd0cc",
+      "title": "Café Nobel bez kofeinu: Jak se stát skutečným paleontologem Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-07T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/cafe-nobel-bez-kofeinu-jak-se-stat-skutecnym-paleontologem-2027-01-07",
+      "ticketUrl": "https://kamvusti.cz/akce/cafe-nobel-bez-kofeinu-jak-se-stat-skutecnym-paleontologem-2027-01-07"
     },
     {
       "id": "7207f82d03291bea",
@@ -240,17 +251,6 @@
       "ticketUrl": "https://www.dkteplice.cz/udalost/lazensky-ples-24/"
     },
     {
-      "id": "8dbe28c457d176c5",
-      "title": "Přespávačka TADELAND",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2027-01-16T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/prespavacka-2027-01-16",
-      "ticketUrl": "https://kamvusti.cz/akce/prespavacka-2027-01-16"
-    },
-    {
       "id": "8ac0792fc8782de3",
       "title": "PSTRUZI",
       "category": "other",
@@ -360,6 +360,17 @@
       "timeUnknown": true,
       "sourceUrl": "https://www.dkteplice.cz/",
       "ticketUrl": "https://www.dkteplice.cz/"
+    },
+    {
+      "id": "e0d4d308f2993052",
+      "title": "Vernisáž výstavy 30 let Česko-německé deklarace Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-27T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vernisaz-vystavy-30-let-cesko-nemecke-deklarace-2027-01-27",
+      "ticketUrl": "https://kamvusti.cz/akce/vernisaz-vystavy-30-let-cesko-nemecke-deklarace-2027-01-27"
     },
     {
       "id": "2d4e624eb421af40",
