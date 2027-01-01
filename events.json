@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:17:18.405827+01:00",
+  "updatedAt": "2027-01-01T13:46:10.526202+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -36,41 +36,6 @@
       "sourceUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "ticketUrl": "https://tickets.nfctron.com/event/studentska-unie-ujep-z-s/vanocni-party-2026/cart",
       "description": "Vánoční party Studentské unie UJEP. Vstup 18+; vstupenky jsou v předprodeji na NFCtron."
-    },
-    {
-      "id": "7a1df2d967e490a5",
-      "title": "Čaj života",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2027-01-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.cajzivota.cz/",
-      "ticketUrl": "https://www.cajzivota.cz/",
-      "dateEnd": "2027-01-31T00:00:00+01:00"
-    },
-    {
-      "id": "600b86d3b538d6c4",
-      "title": "Regionální muzeum Teplice",
-      "category": "other",
-      "venue": "Teplice",
-      "city": "Teplice",
-      "dateStart": "2027-01-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://www.muzeum-teplice.cz/aktuality/lednovy-program",
-      "ticketUrl": "https://www.muzeum-teplice.cz/aktuality/lednovy-program",
-      "dateEnd": "2027-01-31T00:00:00+01:00"
-    },
-    {
-      "id": "4864321f9f13b01d",
-      "title": "NOVOROČNÍ KONCERT SČF",
-      "category": "concert",
-      "venue": "Dům kultury - Koncertní sál",
-      "city": "Teplice",
-      "dateStart": "2027-01-01T13:30:00+01:00",
-      "timeUnknown": false,
-      "sourceUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/",
-      "ticketUrl": "https://www.dkteplice.cz/udalost/novorocni-koncert-scf-6/"
     },
     {
       "id": "4792169c4fb5b5f5",
@@ -553,17 +518,6 @@
       "dateEnd": "2027-10-02T00:00:00+02:00"
     },
     {
-      "id": "ff2e7e165f61cef1",
-      "title": "Výstava Výstava: Somnia In Stratis . – . Café Max",
-      "category": "other",
-      "venue": "Ústí nad Labem",
-      "city": "Ústí nad Labem",
-      "dateStart": "2027-11-01T00:00:00+01:00",
-      "timeUnknown": true,
-      "sourceUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01",
-      "ticketUrl": "https://kamvusti.cz/akce/somnia-in-stratis-2026-11-01"
-    },
-    {
       "id": "c12bde13338ed8f7",
       "title": "Výstava Výstava: Kateřina Komm - Psát sebou . – . Galerie Emila Filly",
       "category": "other",
@@ -573,6 +527,39 @@
       "timeUnknown": true,
       "sourceUrl": "https://kamvusti.cz/akce/vystava-katerina-komm-psat-sebou-2026-11-28",
       "ticketUrl": "https://kamvusti.cz/akce/vystava-katerina-komm-psat-sebou-2026-11-28"
+    },
+    {
+      "id": "d938e98ea8d488de",
+      "title": "Sport Centropol Kluziště na Větruši . – . Areál Větruše",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-11-29T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/centropol-kluziste-na-vetrusi-2026-11-29",
+      "ticketUrl": "https://kamvusti.cz/akce/centropol-kluziste-na-vetrusi-2026-11-29"
+    },
+    {
+      "id": "76416b1a99327bfb",
+      "title": "Ostatní Můj pohled . – . Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-12-01T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/muj-pohled-2026-12-01",
+      "ticketUrl": "https://kamvusti.cz/akce/muj-pohled-2026-12-01"
+    },
+    {
+      "id": "0b9d3e996df3302b",
+      "title": "Výstava Výstava Betlémů 2026 . – . Kostel Nanebevzetí Panny Marie (Šikmý kostel)",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-12-13T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/vystava-betlemu-2026-2026-12-13",
+      "ticketUrl": "https://kamvusti.cz/akce/vystava-betlemu-2026-2026-12-13"
     }
   ],
   "sources": [
