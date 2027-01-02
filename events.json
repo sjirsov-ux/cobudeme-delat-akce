@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:46:10.526202+01:00",
+  "updatedAt": "2027-01-02T12:27:08.685389+01:00",
   "events": [
     {
       "id": "renne-dang-trauma-party-tour-usti-2026-11-21",
@@ -393,6 +393,17 @@
       "timeUnknown": false,
       "sourceUrl": "https://www.ddmteplice.cz/akce/4051-svet-pod-platnem-pololetni-prazdniny",
       "ticketUrl": "https://www.ddmteplice.cz/akce/4051-svet-pod-platnem-pololetni-prazdniny"
+    },
+    {
+      "id": "a64d5ba8b9220d67",
+      "title": "Orchestr střední Evropy a Akkamerata Oblastní muzeum v Ústí nad Labem",
+      "category": "other",
+      "venue": "Ústí nad Labem",
+      "city": "Ústí nad Labem",
+      "dateStart": "2027-01-31T00:00:00+01:00",
+      "timeUnknown": true,
+      "sourceUrl": "https://kamvusti.cz/akce/orchestr-stredni-evropy-a-akkamerata-2027-01-31",
+      "ticketUrl": "https://kamvusti.cz/akce/orchestr-stredni-evropy-a-akkamerata-2027-01-31"
     },
     {
       "id": "d8968054a58dd96a",
